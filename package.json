@@ -1,0 +1,19 @@
+{
+  "name": "crosschain-payments",
+  "version": "0.1.0",
+  "description": "Cross-chain payment routing abstracted by Mainlayer",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mainlayer/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5",
+    "vitest": "^1.6.0"
+  }
+}
