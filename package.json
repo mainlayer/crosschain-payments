@@ -9,7 +9,7 @@
     "lint": "tsc --noEmit"
   },
   "dependencies": {
-    "@mainlayer/sdk": "^1.0.0"
+    "@mainlayer/sdk": "github:mainlayer/mainlayer-js"
   },
   "devDependencies": {
     "@types/node": "^20",
